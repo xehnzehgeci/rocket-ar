@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AETHER PROJECT - AR 啟動程序</title>
+  <style>
+    /* 蘋果極簡風格設定 */
+    body { 
+      display: flex; 
+      flex-direction: column;
+      justify-content: center; 
+      align-items: center; 
+      height: 100vh; 
+      /* Apple 官網經典的淺灰白背景 */
+      background-color: #F5F5F7; 
+      margin: 0; 
+      /* 強制呼叫 Apple 設備原生的 San Francisco 系統字體 */
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      /* 讓字體邊緣更平滑，看起來更精緻 */
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 增加一個極簡的標題 */
+    .title {
+      font-size: 22px;
+      font-weight: 600;
+      color: #1D1D1F; /* Apple 的深灰色 */
+      margin-bottom: 24px;
+      letter-spacing: 0.5px;
+    }
+
+    /* 蘋果風格按鈕 */
+    .launch-btn { 
+      /* 使用 Apple 的主要呼籲動作藍色 (Action Blue) */
+      background-color: #0071E3; 
+      color: #FFFFFF; 
+      text-decoration: none; 
+      font-size: 17px; 
+      font-weight: 600; 
+      padding: 16px 36px; 
+      /* 經典的膠囊圓角 */
+      border-radius: 980px; 
+      /* 柔和、有層次感的陰影 */
+      box-shadow: 0 4px 14px rgba(0, 113, 227, 0.3);
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* 模擬 iOS 點擊時的微縮放互動感 */
+    .launch-btn:active {
+      transform: scale(0.96);
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="title">AETHER PROJECT</div>
+
+  <a rel="ar" href="rocket_nose.usdz" class="launch-btn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+      <path d="M8 0a1 1 0 0 1 1 1v6h6a1 1 0 1 1 0 2H9v6a1 1 0 1 1-2 0V9H1a1 1 0 0 1 0-2h6V1a1 1 0 0 1 1-1z" transform="rotate(45 8 8)"/>
+    </svg>
+    進入 AR 模式
+  </a>
+
+</body>
+</html>
